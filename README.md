@@ -10,3 +10,5 @@ providing functional test, which tests:
 
 in one functional test run execution (per TYPO3 core version) albeit having `EXT:reaction`
 required as development dependency.
+
+Add more details to the `README.md` file.
