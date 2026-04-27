@@ -12,12 +12,14 @@ use Symfony\Component\Console\Input\InputInterface;
 use Symfony\Component\Console\Output\OutputInterface;
 use Symfony\Component\Console\Style\SymfonyStyle;
 use TYPO3\CMS\Core\Core\Bootstrap;
+use TYPO3\CMS\Core\Domain\Repository\PageRepository;
 
 #[AsCommand(name: 'sites:state', description: 'Handle site states (all) in one go')]
 final class SiteStateCommand extends Command
 {
     public function __construct(
         private StateService $stateService,
+        private PageRepository $repository,
     ) {
         parent::__construct();
     }

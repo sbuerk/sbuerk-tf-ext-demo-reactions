@@ -9,6 +9,7 @@ use Symfony\Component\DependencyInjection\Attribute\Autoconfigure;
 use TYPO3\CMS\Core\Database\Connection;
 use TYPO3\CMS\Core\Database\ConnectionPool;
 use TYPO3\CMS\Core\Database\Query\Restriction\HiddenRestriction;
+use TYPO3\CMS\Core\Domain\Repository\PageRepository;
 use TYPO3\CMS\Core\Site\Entity\Site;
 use TYPO3\CMS\Core\Site\SiteFinder;
 
@@ -18,6 +19,7 @@ final class StateService
     public function __construct(
         private SiteFinder $siteFinder,
         private ConnectionPool $connectionPool,
+        private PageRepository $pageRepository,
     ) {
     }
 
